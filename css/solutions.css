@@ -1,0 +1,1344 @@
+/* ============================================
+   SOLUTIONS PAGES STYLES - UNIQUE DESIGNS
+   ============================================ */
+
+/* ========== SHARED STYLES ========== */
+.solution-page {
+    overflow-x: hidden;
+}
+
+/* ========================================
+   E-COMMERCE PAGE - VIBRANT & ENERGETIC
+   ======================================== */
+
+/* E-Commerce Hero - Split diagonal design */
+.ecommerce-hero {
+    padding: calc(var(--header-height) + var(--spacing-16)) 0 var(--spacing-16);
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.ecommerce-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -30%;
+    width: 80%;
+    height: 200%;
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    transform: rotate(-15deg);
+    border-radius: 50px;
+}
+
+.ecommerce-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 150px;
+    background: linear-gradient(to top, white, transparent);
+    z-index: 2;
+}
+
+.ecommerce-hero .container {
+    position: relative;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-12);
+    align-items: center;
+}
+
+.ecommerce-hero-content {
+    color: white;
+}
+
+.ecommerce-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--spacing-2) var(--spacing-4);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--border-radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-6);
+}
+
+.ecommerce-hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: var(--font-weight-extrabold);
+    line-height: 1.1;
+    margin-bottom: var(--spacing-6);
+}
+
+.ecommerce-hero-title span {
+    color: #ffccc2;
+}
+
+.ecommerce-hero-desc {
+    font-size: var(--font-size-xl);
+    opacity: 0.9;
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-8);
+}
+
+.ecommerce-cta {
+    display: flex;
+    gap: var(--spacing-4);
+}
+
+.ecommerce-cta .btn-primary {
+    background: white;
+    color: #ff5b3c;
+    border-color: white;
+}
+
+.ecommerce-cta .btn-primary:hover {
+    background: var(--color-neutral-100);
+    transform: translateY(-2px);
+}
+
+.ecommerce-cta .btn-secondary {
+    background: transparent;
+    color: white;
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* E-Commerce Visual - Floating Product Cards */
+.ecommerce-visual {
+    position: relative;
+    height: 500px;
+}
+
+.floating-card {
+    position: absolute;
+    background: white;
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-2xl);
+    padding: var(--spacing-4);
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-card:nth-child(1) {
+    top: 10%;
+    left: 10%;
+    width: 200px;
+    animation-delay: 0s;
+}
+
+.floating-card:nth-child(2) {
+    top: 30%;
+    right: 5%;
+    width: 220px;
+    animation-delay: 1s;
+}
+
+.floating-card:nth-child(3) {
+    bottom: 15%;
+    left: 20%;
+    width: 180px;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+}
+
+.product-card-img {
+    height: 100px;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+    border-radius: var(--border-radius-md);
+    margin-bottom: var(--spacing-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card-img svg {
+    width: 40px;
+    height: 40px;
+    color: #ff5b3c;
+}
+
+.product-card-title {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-1);
+}
+
+.product-card-price {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: #ff5b3c;
+}
+
+.product-card-stats {
+    display: flex;
+    gap: var(--spacing-3);
+    margin-top: var(--spacing-3);
+    padding-top: var(--spacing-3);
+    border-top: 1px solid var(--color-border-default);
+}
+
+.mini-stat {
+    text-align: center;
+    flex: 1;
+}
+
+.mini-stat-value {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-success);
+}
+
+.mini-stat-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-tertiary);
+}
+
+/* E-Commerce Features - Card Grid with Icons */
+.ecommerce-features {
+    padding: var(--spacing-20) 0;
+    background: white;
+}
+
+.ecommerce-features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-6);
+}
+
+.ecommerce-feature-card {
+    text-align: center;
+    padding: var(--spacing-8);
+    border-radius: var(--border-radius-xl);
+    background: var(--color-bg-secondary);
+    transition: var(--transition-all);
+    position: relative;
+    overflow: hidden;
+}
+
+.ecommerce-feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: #ff5b3c;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.ecommerce-feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.ecommerce-feature-card:hover::before {
+    transform: scaleX(1);
+}
+
+.ecommerce-feature-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto var(--spacing-5);
+    background: linear-gradient(135deg, #ff5b3c 0%, #e84a2c 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.ecommerce-feature-card h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-3);
+    color: var(--color-text-primary);
+}
+
+.ecommerce-feature-card p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+}
+
+/* E-Commerce Stats Banner */
+.ecommerce-stats-banner {
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    padding: var(--spacing-12) 0;
+}
+
+.stats-banner-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-8);
+    text-align: center;
+    color: white;
+}
+
+.banner-stat-value {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-extrabold);
+    margin-bottom: var(--spacing-2);
+}
+
+.banner-stat-label {
+    font-size: var(--font-size-sm);
+    opacity: 0.9;
+}
+
+/* ========================================
+   AGENTS AGGREGATION - NETWORK/CONNECTED
+   ======================================== */
+
+/* Agents Hero - Network visualization */
+.agents-hero {
+    padding: calc(var(--header-height) + var(--spacing-16)) 0 var(--spacing-20);
+    background: #0a192f;
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Animated network background */
+.network-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+}
+
+.network-node {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #ff5b3c;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.network-node:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.network-node:nth-child(2) { top: 60%; left: 25%; animation-delay: 0.5s; }
+.network-node:nth-child(3) { top: 30%; left: 40%; animation-delay: 1s; }
+.network-node:nth-child(4) { top: 70%; left: 60%; animation-delay: 1.5s; }
+.network-node:nth-child(5) { top: 25%; left: 75%; animation-delay: 2s; }
+.network-node:nth-child(6) { top: 80%; left: 85%; animation-delay: 2.5s; }
+.network-node:nth-child(7) { top: 45%; left: 90%; animation-delay: 0.3s; }
+.network-node:nth-child(8) { top: 15%; left: 55%; animation-delay: 1.2s; }
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.5); opacity: 1; }
+}
+
+.network-line {
+    position: absolute;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ff5b3c, transparent);
+    opacity: 0.3;
+    animation: linePulse 4s ease-in-out infinite;
+}
+
+.network-line:nth-child(9) { top: 25%; left: 10%; width: 200px; transform: rotate(30deg); animation-delay: 0s; }
+.network-line:nth-child(10) { top: 55%; left: 25%; width: 300px; transform: rotate(-15deg); animation-delay: 1s; }
+.network-line:nth-child(11) { top: 40%; left: 50%; width: 250px; transform: rotate(45deg); animation-delay: 2s; }
+
+@keyframes linePulse {
+    0%, 100% { opacity: 0.1; }
+    50% { opacity: 0.5; }
+}
+
+.agents-hero .container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    max-width: 900px;
+}
+
+.agents-hero-content {
+    color: white;
+}
+
+.agents-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--spacing-2) var(--spacing-4);
+    background: rgba(255, 91, 60, 0.1);
+    border: 1px solid rgba(255, 91, 60, 0.3);
+    border-radius: var(--border-radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-6);
+    color: #ff5b3c;
+}
+
+.agents-hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: var(--font-weight-extrabold);
+    line-height: 1.1;
+    margin-bottom: var(--spacing-6);
+}
+
+.agents-hero-title span {
+    color: #ff5b3c;
+}
+
+.agents-hero-desc {
+    font-size: var(--font-size-xl);
+    opacity: 0.8;
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-8);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.agents-cta {
+    display: flex;
+    gap: var(--spacing-4);
+    justify-content: center;
+    margin-bottom: var(--spacing-12);
+}
+
+.agents-cta .btn-primary {
+    background: #ff5b3c;
+    color: white;
+    border-color: #ff5b3c;
+}
+
+.agents-cta .btn-primary:hover {
+    background: #e84a2c;
+    transform: translateY(-2px);
+}
+
+.agents-cta .btn-secondary {
+    background: transparent;
+    color: #ff5b3c;
+    border-color: #ff5b3c;
+}
+
+/* Agents Dashboard Preview */
+.agents-dashboard-preview {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 91, 60, 0.2);
+    border-radius: var(--border-radius-2xl);
+    padding: var(--spacing-6);
+    backdrop-filter: blur(10px);
+    margin-top: var(--spacing-8);
+}
+
+.agents-dash-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-6);
+    padding-bottom: var(--spacing-4);
+    border-bottom: 1px solid rgba(255, 91, 60, 0.2);
+}
+
+.agents-dash-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: white;
+}
+
+.agents-dash-status {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    font-size: var(--font-size-sm);
+    color: #ff5b3c;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #ff5b3c;
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.agents-stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-4);
+}
+
+.agents-stat-box {
+    background: rgba(255, 91, 60, 0.1);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-4);
+    text-align: center;
+}
+
+.agents-stat-value {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: #ff5b3c;
+    margin-bottom: var(--spacing-1);
+}
+
+.agents-stat-label {
+    font-size: var(--font-size-xs);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Agents Features - Horizontal Cards */
+.agents-features {
+    padding: var(--spacing-20) 0;
+    background: var(--color-bg-primary);
+}
+
+.agents-feature-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-12);
+    align-items: center;
+    margin-bottom: var(--spacing-16);
+}
+
+.agents-feature-row:nth-child(even) {
+    direction: rtl;
+}
+
+.agents-feature-row:nth-child(even) > * {
+    direction: ltr;
+}
+
+.agents-feature-row:last-child {
+    margin-bottom: 0;
+}
+
+.agents-feature-content h3 {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-4);
+    color: var(--color-text-primary);
+}
+
+.agents-feature-content p {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-6);
+}
+
+.feature-checklist {
+    list-style: none;
+}
+
+.feature-checklist li {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-2) 0;
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+}
+
+.feature-checklist li svg {
+    width: 20px;
+    height: 20px;
+    color: #ff5b3c;
+    flex-shrink: 0;
+}
+
+.agents-feature-visual {
+    background: linear-gradient(135deg, #0a192f 0%, #112240 100%);
+    border-radius: var(--border-radius-2xl);
+    padding: var(--spacing-8);
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-placeholder {
+    width: 100%;
+    text-align: center;
+}
+
+.visual-icon {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto var(--spacing-4);
+    background: rgba(255, 91, 60, 0.1);
+    border: 2px solid #ff5b3c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff5b3c;
+}
+
+.visual-label {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: var(--font-size-sm);
+}
+
+/* ========================================
+   FINANCIAL - PREMIUM & TRUSTWORTHY
+   ======================================== */
+
+/* Financial Hero - Elegant gradient with patterns */
+.financial-hero {
+    padding: calc(var(--header-height) + var(--spacing-16)) 0 var(--spacing-20);
+    background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+    position: relative;
+    overflow: hidden;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Geometric pattern overlay */
+.financial-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        linear-gradient(30deg, transparent 40%, rgba(255, 91, 60, 0.03) 40%, rgba(255, 91, 60, 0.03) 60%, transparent 60%),
+        linear-gradient(-30deg, transparent 40%, rgba(255, 91, 60, 0.03) 40%, rgba(255, 91, 60, 0.03) 60%, transparent 60%);
+    background-size: 60px 100px;
+}
+
+/* Accent line */
+.financial-hero::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ff5b3c, transparent);
+    opacity: 0.3;
+}
+
+.financial-hero .container {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--spacing-16);
+    align-items: center;
+}
+
+.financial-hero-content {
+    color: white;
+}
+
+.financial-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--spacing-2) var(--spacing-4);
+    background: linear-gradient(135deg, rgba(255, 91, 60, 0.2) 0%, rgba(255, 91, 60, 0.1) 100%);
+    border: 1px solid rgba(255, 91, 60, 0.3);
+    border-radius: var(--border-radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-6);
+    color: #ff5b3c;
+}
+
+.financial-hero-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.2;
+    margin-bottom: var(--spacing-6);
+    letter-spacing: -0.02em;
+}
+
+.financial-hero-title span {
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.financial-hero-desc {
+    font-size: var(--font-size-lg);
+    opacity: 0.8;
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-8);
+}
+
+.financial-cta {
+    display: flex;
+    gap: var(--spacing-4);
+    margin-bottom: var(--spacing-10);
+}
+
+.financial-cta .btn-primary {
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    color: white;
+    border-color: #ff5b3c;
+    font-weight: var(--font-weight-semibold);
+}
+
+.financial-cta .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(255, 91, 60, 0.3);
+}
+
+.financial-cta .btn-secondary {
+    background: transparent;
+    color: #ff5b3c;
+    border-color: #ff5b3c;
+}
+
+/* Trust badges */
+.trust-badges {
+    display: flex;
+    gap: var(--spacing-6);
+    flex-wrap: wrap;
+}
+
+.trust-badge {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--spacing-3) var(--spacing-4);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.trust-badge svg {
+    width: 20px;
+    height: 20px;
+    color: #ff5b3c;
+}
+
+/* Financial Visual - Security Shield */
+.financial-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.security-shield {
+    position: relative;
+    width: 300px;
+    height: 350px;
+}
+
+.shield-main {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(255, 91, 60, 0.1) 0%, rgba(255, 91, 60, 0.05) 100%);
+    border: 2px solid #ff5b3c;
+    border-radius: 50% 50% 50% 50% / 30% 30% 70% 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    animation: shieldGlow 3s ease-in-out infinite;
+}
+
+@keyframes shieldGlow {
+    0%, 100% { box-shadow: 0 0 30px rgba(255, 91, 60, 0.2); }
+    50% { box-shadow: 0 0 60px rgba(255, 91, 60, 0.4); }
+}
+
+.shield-icon {
+    color: #ff5b3c;
+    margin-bottom: var(--spacing-4);
+}
+
+.shield-text {
+    text-align: center;
+    color: white;
+}
+
+.shield-text h4 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-2);
+}
+
+.shield-text p {
+    font-size: var(--font-size-sm);
+    opacity: 0.7;
+}
+
+.shield-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid rgba(255, 91, 60, 0.3);
+    border-radius: 50%;
+    animation: rotate 20s linear infinite;
+}
+
+.shield-ring:nth-child(2) {
+    width: 120%;
+    height: 120%;
+}
+
+.shield-ring:nth-child(3) {
+    width: 140%;
+    height: 140%;
+    animation-direction: reverse;
+    animation-duration: 25s;
+}
+
+@keyframes rotate {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Financial Features - Premium Cards */
+.financial-features {
+    padding: var(--spacing-20) 0;
+    background: #fafafa;
+}
+
+.financial-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-8);
+}
+
+.financial-feature-card {
+    background: white;
+    border-radius: var(--border-radius-xl);
+    padding: var(--spacing-8);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--color-border-default);
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-all);
+}
+
+.financial-feature-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff5b3c 0%, #ff8c69 100%);
+}
+
+.financial-feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.financial-feature-number {
+    position: absolute;
+    top: var(--spacing-4);
+    right: var(--spacing-4);
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-lg);
+}
+
+.financial-feature-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+    border-radius: var(--border-radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff5b3c;
+    margin-bottom: var(--spacing-5);
+}
+
+.financial-feature-card h3 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-3);
+    color: var(--color-text-primary);
+}
+
+.financial-feature-card p {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+}
+
+/* Financial Compliance Section */
+.compliance-section {
+    padding: var(--spacing-20) 0;
+    background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+}
+
+.compliance-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-6);
+}
+
+.compliance-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 91, 60, 0.2);
+    border-radius: var(--border-radius-xl);
+    padding: var(--spacing-8);
+    text-align: center;
+    transition: var(--transition-all);
+}
+
+.compliance-card:hover {
+    background: rgba(255, 91, 60, 0.05);
+    border-color: #ff5b3c;
+}
+
+.compliance-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto var(--spacing-4);
+    border: 2px solid #ff5b3c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff5b3c;
+}
+
+.compliance-card h4 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: white;
+    margin-bottom: var(--spacing-2);
+}
+
+.compliance-card p {
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ========== SHARED SECTIONS ========== */
+
+/* Section Headers */
+.section-header-dark {
+    text-align: center;
+    margin-bottom: var(--spacing-16);
+    color: white;
+}
+
+.section-header-dark h2 {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-4);
+}
+
+.section-header-dark p {
+    font-size: var(--font-size-lg);
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Testimonial Sections */
+.testimonial-dark {
+    padding:  var(--spacing-20) 0;
+    background: var(--color-neutral-900);
+}
+
+.testimonial-ecommerce {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.testimonial-agents {
+    background: #0a192f;
+}
+
+.testimonial-financial {
+    background: linear-gradient(180deg, #0d0d0d 0%, #1a1a1a 100%);
+}
+
+.testimonial-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.testimonial-quote-mark {
+    font-size: 4rem;
+    color: #ff5b3c;
+    margin-bottom: var(--spacing-4);
+    line-height: 1;
+}
+
+.testimonial-quote {
+    font-size: var(--font-size-2xl);
+    color: white;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-8);
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-4);
+}
+
+.testimonial-avatar {
+    width: 60px;
+    height: 60px;
+    background: #ff5b3c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-xl);
+}
+
+.testimonial-author-info {
+    text-align: left;
+    color: white;
+}
+
+.testimonial-author-name {
+    font-weight: var(--font-weight-semibold);
+}
+
+.testimonial-author-role {
+    opacity: 0.7;
+    font-size: var(--font-size-sm);
+}
+
+/* CTA Sections */
+.cta-ecommerce {
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+}
+
+.cta-agents {
+    background: linear-gradient(135deg, #0a192f 0%, #112240 100%);
+    padding: var(--spacing-20) 0;
+}
+
+.cta-agents .cta-content {
+    text-align: center;
+    color: white;
+}
+
+.cta-agents .cta-content h2 {
+    font-size: var(--font-size-4xl);
+    margin-bottom: var(--spacing-4);
+}
+
+.cta-agents .cta-content p {
+    font-size: var(--font-size-xl);
+    opacity: 0.8;
+    margin-bottom: var(--spacing-8);
+}
+
+.cta-agents .btn-primary {
+    background: #ff5b3c;
+    color: white;
+}
+
+.cta-financial {
+    background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+    padding: var(--spacing-20) 0;
+    position: relative;
+}
+
+.cta-financial-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-12);
+    align-items: center;
+}
+
+.cta-financial-text {
+    color: white;
+}
+
+.cta-financial-text h2 {
+    font-size: var(--font-size-4xl);
+    margin-bottom: var(--spacing-4);
+}
+
+.cta-financial-text p {
+    font-size: var(--font-size-lg);
+    opacity: 0.8;
+    margin-bottom: var(--spacing-8);
+}
+
+.cta-financial-buttons {
+    display: flex;
+    gap: var(--spacing-4);
+}
+
+.cta-financial .btn-primary {
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    color: white;
+    border: none;
+}
+
+.cta-financial .btn-secondary {
+    color: #ff5b3c;
+    border-color: #ff5b3c;
+}
+
+.cta-form-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 91, 60, 0.2);
+    border-radius: var(--border-radius-xl);
+    padding: var(--spacing-8);
+}
+
+.cta-form-card h3 {
+    color: white;
+    margin-bottom: var(--spacing-6);
+    font-size: var(--font-size-xl);
+}
+
+.cta-form-card .form-label {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.cta-form-card .form-input {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 91, 60, 0.3);
+    color: white;
+}
+
+.cta-form-card .form-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.cta-form-card .btn-primary {
+    background: linear-gradient(135deg, #ff5b3c 0%, #ff8c69 100%);
+    color: white;
+    border: none;
+}
+
+/* Other Solutions Section */
+.other-solutions {
+    padding: var(--spacing-16) 0;
+    background: var(--color-bg-secondary);
+}
+
+.other-solutions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-6);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.other-solution-card {
+    background: white;
+    border-radius: var(--border-radius-xl);
+    padding: var(--spacing-6);
+    display: flex;
+    gap: var(--spacing-4);
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition-all);
+}
+
+.other-solution-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+}
+
+.other-solution-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--border-radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.other-solution-icon.ecommerce-icon {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #ff5b3c;
+}
+
+.other-solution-icon.agents-icon {
+    background: #0a192f;
+    color: #ff5b3c;
+}
+
+.other-solution-icon.financial-icon {
+    background: #1a1a1a;
+    color: #ff5b3c;
+}
+
+.other-solution-title {
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-1);
+}
+
+.other-solution-desc {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+    .ecommerce-hero .container,
+    .financial-hero .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .ecommerce-cta,
+    .financial-cta {
+        justify-content: center;
+    }
+    
+    .trust-badges {
+        justify-content: center;
+    }
+    
+    .ecommerce-visual {
+        display: none;
+    }
+    
+    .financial-visual {
+        display: none;
+    }
+    
+    .ecommerce-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .agents-feature-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .agents-feature-row:nth-child(even) {
+        direction: ltr;
+    }
+    
+    .financial-features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .compliance-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stats-banner-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .agents-stats-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .cta-financial-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-financial-text {
+        text-align: center;
+    }
+    
+    .cta-financial-buttons {
+        justify-content: center;
+    }
+    
+    .other-solutions-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .ecommerce-features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-banner-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .compliance-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .agents-stats-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .testimonial-quote {
+        font-size: var(--font-size-xl);
+    }
+}
+@media (max-width: 576px){
+    .cta-financial-buttons {
+    display: grid;
+}
+.financial-cta {
+    display: grid;
+}
+.btn-lg {
+    font-size: 14px;
+}
+.section-header-dark h2 {
+    font-size: 23px;
+}
+}
+@media (max-width: 480px){
+    .agents-cta {
+    display: grid;
+}
+.section-header {
+    margin-bottom: 20px;
+}
+.agents-feature-content h3 {
+    text-align: center;
+    font-size: 20px;
+}
+.agents-feature-content p {
+    text-align: center;
+}
+.testimonial-author-info {
+    text-align: center;
+}
+.testimonial-avatar {
+    margin: auto;
+}
+.testimonial-author {
+    display: grid !important;
+}
+.ecommerce-cta {
+    display: grid;
+}
+}

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+        <title>Custom Domains | Zurix Dashboard</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="icon" type="image/svg" href="images/favicon.svg">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="css/design-system.css">
+        <link rel="stylesheet" href="css/dashboard.css">
+    </head>
+    <body>
+        <!-- Sidebar -->
+        <div class="mobile_menu">
+            <svg fill="#000000" width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                 <path fill-rule="evenodd" d="M21,17 C21.5522847,17 22,17.4477153 22,18 C22,18.5522847 21.5522847,19 21,19 L3,19 C2.44771525,19 2,18.5522847 2,18 C2,17.4477153 2.44771525,17 3,17 L21,17 Z M21,11 C21.5522847,11 22,11.4477153 22,12 C22,12.5522847 21.5522847,13 21,13 L3,13 C2.44771525,13 2,12.5522847 2,12 C2,11.4477153 2.44771525,11 3,11 L21,11 Z M21,5 C21.5522847,5 22,5.44771525 22,6 C22,6.55228475 21.5522847,7 21,7 L3,7 C2.44771525,7 2,6.55228475 2,6 C2,5.44771525 2.44771525,5 3,5 L21,5 Z"/>
+            </svg>
+        </div>
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Zurix" height="32">
+                </a>
+                <svg fill="#000000" width="800px" height="800px" viewBox="-6 -6 24 24" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMin" class="jam jam-close"><path d='M7.314 5.9l3.535-3.536A1 1 0 1 0 9.435.95L5.899 4.485 2.364.95A1 1 0 1 0 .95 2.364l3.535 3.535L.95 9.435a1 1 0 1 0 1.414 1.414l3.535-3.535 3.536 3.535a1 1 0 1 0 1.414-1.414L7.314 5.899z' /></svg>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="nav-section-label">Products</div>
+                <a href="dashboard.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><rect x="3" y="3"
+                            width="7" height="7"></rect><rect x="14" y="3"
+                            width="7" height="7"></rect><rect x="14" y="14"
+                            width="7" height="7"></rect><rect x="3" y="14"
+                            width="7" height="7"></rect></svg>
+                    Dashboard
+                </a>
+                <a href="dashboard-links.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><path
+                            d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path
+                            d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                    URL Shortener
+                </a>
+                <a href="dashboard-qr.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><rect x="3" y="3"
+                            width="7" height="7"></rect><rect x="14" y="3"
+                            width="7" height="7"></rect><rect x="3" y="14"
+                            width="7" height="7"></rect><path
+                            d="M14 14h7v7h-7z"></path></svg>
+                    QR Code Generator
+                </a>
+                <a href="dashboard-domains.html" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><circle cx="12"
+                            cy="12" r="10"></circle><line x1="2" y1="12" x2="22"
+                            y2="12"></line><path
+                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    Custom Domains
+                </a>
+                <a href="dashboard-pages.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><rect x="3" y="3"
+                            width="18" height="18" rx="2"></rect><path
+                            d="M3 9h18"></path><path d="M9 21V9"></path></svg>
+                    Landing Pages
+                </a>
+                <a href="dashboard-analytics.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><path
+                            d="M18 20V10"></path><path d="M12 20V4"></path><path
+                            d="M6 20v-6"></path></svg>
+                    Analytics
+                </a>
+                <div class="nav-section-label">Solutions</div>
+                <a href="ecommerce.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><circle cx="9"
+                            cy="21" r="1"></circle><circle cx="20" cy="21"
+                            r="1"></circle><path
+                            d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    E-Commerce
+                </a>
+                <a href="agents-aggregation.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><path
+                            d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle
+                            cx="9" cy="7" r="4"></circle><path
+                            d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path
+                            d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    Agents Aggregation
+                </a>
+                <a href="financial.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><line x1="12"
+                            y1="1" x2="12" y2="23"></line><path
+                            d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    Financial Services
+                </a>
+                <div class="nav-section-label">Account</div>
+                <a href="settings.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"><circle cx="12"
+                            cy="12" r="3"></circle><path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                    Settings
+                </a>
+                <a href="login.html" class="nav-item">
+                    <button type="submit"
+                        class="btn btn-primary">Logout</button>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-menu">
+                    <div class="user-avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">John Doe</div>
+                        <div class="user-email">john@company.com</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-content">
+                    <h1 class="page-title">Custom Domains</h1>
+                    <button class="btn btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="2"><line x1="12" y1="5" x2="12"
+                                y2="19"></line><line x1="5" y1="12" x2="19"
+                                y2="12"></line></svg>
+                        Add Domain
+                    </button>
+                </div>
+            </header>
+
+            <section class="add-domain-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Add Custom Domain</h3>
+                    </div>
+                    <div class="card-body">
+                        <form class="create-form">
+                            <div class="form-row">
+                                <div class="form-group" style="flex: 2;">
+                                    <label class="form-label">Domain
+                                        Name</label>
+                                    <input type="text" class="form-input"
+                                        placeholder="links.yourbrand.com">
+                                </div>
+                                <button type="submit"
+                                    class="btn btn-primary btn-lg">Add
+                                    Domain</button>
+                            </div>
+                        </form>
+                        <div class="setup-guide">
+                            <h4>Setup Instructions</h4>
+                            <ol class="setup-steps">
+                                <li>Add your domain above</li>
+                                <li>Add a CNAME record pointing to
+                                    <code>custom.zurix.io</code></li>
+                                <li>Wait for DNS propagation (up to 48
+                                    hours)</li>
+                                <li>SSL certificate will be automatically
+                                    generated</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="domains-list">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="section-header">
+                            <h2>Your Domains</h2>
+                        </div>
+                    </div>
+                    <div class="card-body" style="padding: 0;">
+                        <div class="table-container">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Domain</th>
+                                        <th>Links</th>
+                                        <th>SSL Status</th>
+                                        <th>Status</th>
+                                        <th>Added</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="domain-cell">
+                                                <svg width="18" height="18"
+                                                    viewBox="0 0 24 24"
+                                                    fill="none" stroke="#ff5b3c"
+                                                    stroke-width="2"><circle
+                                                        cx="12" cy="12"
+                                                        r="10"></circle><line
+                                                        x1="2" y1="12" x2="22"
+                                                        y2="12"></line><path
+                                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                                                <span>links.com</span>
+                                            </div>
+                                        </td>
+                                        <td>245</td>
+                                        <td><span
+                                                class="badge badge-success">Valid</span></td>
+                                        <td><span
+                                                class="badge badge-success">Active</span></td>
+                                        <td>Oct 15, 2026</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn"
+                                                    title="Settings"><svg
+                                                        width="16" height="16"
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="2"><circle
+                                                            cx="12" cy="12"
+                                                            r="3"></circle><path
+                                                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09"></path></svg></button>
+                                                <button class="icon-btn danger"
+                                                    title="Remove"><svg
+                                                        width="16" height="16"
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="2"><polyline
+                                                            points="3 6 5 6 21 6"></polyline><path
+                                                            d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="domain-cell">
+                                                <svg width="18" height="18"
+                                                    viewBox="0 0 24 24"
+                                                    fill="none" stroke="#ff5b3c"
+                                                    stroke-width="2"><circle
+                                                        cx="12" cy="12"
+                                                        r="10"></circle><line
+                                                        x1="2" y1="12" x2="22"
+                                                        y2="12"></line><path
+                                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                                                <span>go.mybrand.io</span>
+                                            </div>
+                                        </td>
+                                        <td>128</td>
+                                        <td><span
+                                                class="badge badge-success">Valid</span></td>
+                                        <td><span
+                                                class="badge badge-success">Active</span></td>
+                                        <td>Sep 23, 2026</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn"
+                                                    title="Settings"><svg
+                                                        width="16" height="16"
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="2"><circle
+                                                            cx="12" cy="12"
+                                                            r="3"></circle><path
+                                                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09"></path></svg></button>
+                                                <button class="icon-btn danger"
+                                                    title="Remove"><svg
+                                                        width="16" height="16"
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="2"><polyline
+                                                            points="3 6 5 6 21 6"></polyline><path
+                                                            d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <div class="domain-cell">
+                                                <svg width="18" height="18"
+                                                    viewBox="0 0 24 24"
+                                                    fill="none" stroke="#999"
+                                                    stroke-width="2"><circle
+                                                        cx="12" cy="12"
+                                                        r="10"></circle><line
+                                                        x1="2" y1="12" x2="22"
+                                                        y2="12"></line><path
+                                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                                                <span>short.newproject.dev</span>
+                                            </div>
+                                        </td>
+                                        <td>0</td>
+                                        <td><span
+                                                class="badge badge-warning">Pending</span></td>
+                                        <td><span
+                                                class="badge badge-warning">Verifying</span></td>
+                                        <td>Nov 20, 2026</td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="icon-btn"
+                                                    title="Verify DNS"><svg
+                                                        width="16" height="16"
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="2"><polyline
+                                                            points="23 4 23 10 17 10"></polyline><path
+                                                            d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg></button>
+                                                <button class="icon-btn danger"
+                                                    title="Remove"><svg
+                                                        width="16" height="16"
+                                                        viewBox="0 0 24 24"
+                                                        fill="none"
+                                                        stroke="currentColor"
+                                                        stroke-width="2"><polyline
+                                                            points="3 6 5 6 21 6"></polyline><path
+                                                            d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dns-help">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>DNS Configuration Help</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="dns-info-grid">
+                            <div class="dns-info-item">
+                                <h4>CNAME Record</h4>
+                                <div class="dns-record">
+                                    <div class="dns-row">
+                                        <span class="dns-label">Type:</span>
+                                        <span class="dns-value">CNAME</span>
+                                    </div>
+                                    <div class="dns-row">
+                                        <span class="dns-label">Name:</span>
+                                        <span class="dns-value">links (or your
+                                            subdomain)</span>
+                                    </div>
+                                    <div class="dns-row">
+                                        <span class="dns-label">Value:</span>
+                                        <span
+                                            class="dns-value">custom.zurix.io</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dns-info-item">
+                                <h4>Common DNS Providers</h4>
+                                <ul class="dns-providers">
+                                    <li>Cloudflare</li>
+                                    <li>GoDaddy</li>
+                                    <li>Namecheap</li>
+                                    <li>Google Domains</li>
+                                    <li>AWS Route 53</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <script src="js/dashboard.js"></script>
+    </body>
+</html>
